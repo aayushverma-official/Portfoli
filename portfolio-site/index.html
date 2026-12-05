@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aayush Verma · Mechanical engineering portfolio</title>
+  <meta name="description" content="Mechanical engineering portfolio of Aayush Verma: SolidWorks CAD, robotics and vehicle design projects.">
+  <meta name="theme-color" content="#EDEBE6">
+  <!-- Open Graph / LinkedIn preview: replace the [PLACEHOLDERS] and the URL -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aayush Verma · Mechanical engineering portfolio">
+  <meta property="og:description" content="CAD, robotics and vehicle design: projects, drawings and builds.">
+  <meta property="og:url" content="https://[your-username].github.io/[repo-name]/">
+  <meta property="og:image" content="https://[your-username].github.io/[repo-name]/assets/images/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{var h=document.documentElement;if(sessionStorage.getItem("loaded"))h.classList.add("no-loader");if(!sessionStorage.getItem("heroSeen")&&!location.hash&&!matchMedia("(prefers-reduced-motion: reduce)").matches)h.classList.add("pre-enter")}catch(e){}</script>
+</head>
+<body>
+  <div class="loader" id="loader" role="presentation"><p>Loading</p></div>
+
+  <main id="main">
+    <!-- =====================================================
+         SECTION 1 · HOME (menu: Home)
+         ===================================================== -->
+
+    <!-- Cover sheet -->
+    <section class="hero tone-light" id="home" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <div class="hero-block" aria-hidden="true" data-enter>
+          <svg class="dims" id="hero-dims"></svg>
+          <div class="titleblock" id="titleblock"></div>
+        </div>
+        <h1 class="hero-title" id="hero-title"><span class="kicker" data-enter>Mechanical engineering</span> <span class="hero-word" data-enter>Portfolio</span></h1>
+      </div>
+      <div class="hero-foot" data-enter>
+        <div class="hero-id">
+          <p class="hero-name" id="hero-name"></p>
+          <p id="hero-role"></p>
+          <p class="hero-loc" id="hero-loc"></p>
+        </div>
+        <div class="hero-pitch">
+          <p class="hero-sub" id="hero-sub"></p>
+          <div class="hero-actions" id="hero-actions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.1 About -->
+    <section class="section tone-light" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="sec-head"><p class="sec-no">1.1</p><h2 class="sec-title" id="about-title">About me</h2></header>
+        <div class="cols about-grid">
+          <figure class="photo-frame" id="about-photo"></figure>
+          <div class="about-text" id="about-text"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1.2 Story -->
+    <section class="section flush tone-light" id="story" aria-labelledby="story-title">
+      <div class="wrap">
+        <header class="sec-head"><p class="sec-no">1.2</p><h2 class="sec-title" id="story-title">How I got here</h2></header>
+        <div class="cols"><ol class="story" id="story-list"></ol></div>
+      </div>
+    </section>
+
+    <!-- 1.3 Education -->
+    <section class="section flush tone-light" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <header class="sec-head"><p class="sec-no">1.3</p><h2 class="sec-title" id="edu-title">Education and experience</h2></header>
+        <ol class="timeline" id="timeline-list"></ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 2 · PROJECTS (menu: Projects)
+         ===================================================== -->
+
+    <!-- 2.1 Project wheel -->
+    <section class="section panel tone-dark" id="projects" aria-labelledby="panel-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-no">2.1</p>
+          <h2 class="sec-title" id="panel-title">Selected projects</h2>
+          <p class="sec-intro">CAD, robotics and vehicle design.<span class="ring-tip"> Drag or scroll to turn the wheel, then open the card in front.</span></p>
+        </header>
+      </div>
+
+      <div class="ring-stage" id="ring-stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Project wheel. Use the left and right arrow keys to turn it.">
+        <svg class="ring-guides" id="ring-guides" aria-hidden="true"></svg>
+        <div class="ring-core" id="ring-core"></div>
+        <div id="ring-cards"></div>
+      </div>
+      <div class="ring-controls">
+        <button class="ring-btn" id="ring-prev" type="button" aria-label="Previous project"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <a class="ring-open" id="ring-readout" href="projects.html"></a>
+        <button class="ring-btn" id="ring-next" type="button" aria-label="Next project"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </section>
+
+    <!-- 2.2 Skills -->
+    <section class="section flush tone-dark" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <header class="sec-head"><p class="sec-no">2.2</p><h2 class="sec-title" id="skills-title">Skills and tools</h2></header>
+        <div class="skills-stage">
+          <svg class="skills-drawing" id="skills-drawing" aria-hidden="true"></svg>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2.3 3D model -->
+    <section class="section flush tone-dark" id="model" aria-labelledby="model-title">
+      <div class="wrap">
+        <header class="sec-head"><p class="sec-no">2.3</p><h2 class="sec-title" id="model-title">A part in 3D</h2></header>
+        <div class="cols model-grid">
+          <div class="viewer" id="viewer"><span class="viewer-tag">Isometric view</span></div>
+          <div class="model-info" id="model-info"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently building and learning -->
+    <section class="section flush tone-dark" aria-labelledby="now-title">
+      <div class="wrap">
+        <div class="cols now-row">
+          <h2 class="now-label" id="now-title">Currently</h2>
+          <ul class="now-list" id="now-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         SECTION 3 · CONTACT (menu: Contact)
+         ===================================================== -->
+    <section class="section tone-light" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="sec-no">3.1</p>
+          <h2 class="sec-title contact-big" id="contact-title"></h2>
+          <p class="sec-intro" id="contact-note"></p>
+        </header>
+        <div class="cols">
+          <div class="span-body">
+            <ul class="contact-list" id="contact-list"></ul>
+            <div class="contact-actions" id="contact-actions"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="data/content.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

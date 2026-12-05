@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Aayush Verma</title>
+  <meta name="description" content="All mechanical engineering projects by Aayush Verma: CAD, robotics, vehicles and design.">
+  <meta name="theme-color" content="#EDEBE6">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects · Aayush Verma">
+  <meta property="og:description" content="CAD, robotics, vehicle and design projects.">
+  <meta property="og:image" content="https://[your-username].github.io/[repo-name]/assets/images/og-image.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(sessionStorage.getItem("loaded"))document.documentElement.classList.add("no-loader")}catch(e){}</script>
+</head>
+<body>
+  <div class="loader" id="loader" role="presentation"><p>Loading</p></div>
+  <main id="main">
+    <section class="page-head tone-light">
+      <div class="wrap cols">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Projects</p>
+        <div class="page-main">
+          <h1 class="page-title">Projects</h1>
+          <p class="page-intro" id="proj-intro"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tone-dark" aria-label="Project list" style="padding-top:64px">
+      <div class="wrap">
+        <div class="toolbar">
+          <div class="filters" id="filters" role="group" aria-label="Filter projects by category"></div>
+          <span class="count-label" id="proj-count" aria-live="polite"></span>
+        </div>
+        <div class="p-grid" id="p-grid"></div>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="data/content.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/projects.js" defer></script>
+</body>
+</html>

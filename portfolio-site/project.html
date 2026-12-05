@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project · Aayush Verma</title>
+  <meta name="description" content="Engineering case study by Aayush Verma.">
+  <meta name="theme-color" content="#EDEBE6">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Project case study · Aayush Verma">
+  <meta property="og:image" content="https://[your-username].github.io/[repo-name]/assets/images/og-image.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>try{if(sessionStorage.getItem("loaded"))document.documentElement.classList.add("no-loader")}catch(e){}</script>
+</head>
+<body>
+  <div class="loader" id="loader" role="presentation"><p>Loading</p></div>
+  <main id="main">
+    <section class="page-head tone-light" id="cs-head"></section>
+    <section class="section tone-dark" style="padding-top:64px">
+      <div class="wrap" id="cs-body"></div>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-close" type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    <button class="lb-prev" type="button" aria-label="Previous image"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+    <img alt="">
+    <button class="lb-next" type="button" aria-label="Next image"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    <span class="lb-count"></span>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="data/content.js" defer></script>
+  <script src="js/common.js" defer></script>
+  <script src="js/project.js" defer></script>
+</body>
+</html>
